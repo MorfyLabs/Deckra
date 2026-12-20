@@ -3,6 +3,17 @@ Morfy3D - https://morfy3d.com.br/deckra
 ==========================================================================
 
 
+3.0.8 beta - 20/12/2026
+--------------------------------------------------------------------------
+Correções
+- Memória: o cache de capas do widget agora tem limite (arredonda o tamanho como a versão em Python).
+- Vigia de memória: acima de 300 MB o app descarta a amostra do widget e registra o que aconteceu.
+Melhorias
+- Prioriza players de música (Spotify, Amazon Music...) quando há também um navegador tocando.
+- Cor da capa: usa a cor mais forte e vibrante em vez de misturar tudo.
+- Registro de diagnóstico leve: em travamento ou memória alta grava diagnostico.log com o que o app fazia.
+
+
 3.0.7 beta - 18/12/2026
 --------------------------------------------------------------------------
 Melhorias
