@@ -3,6 +3,12 @@ Morfy3D - https://morfy3d.com.br/deckra
 ==========================================================================
 
 
+3.0.9 beta - 21/12/2026
+--------------------------------------------------------------------------
+Correções
+- Janela presa fora da tela (parecia travada e não abria pelo ícone): o app detecta e devolve ao centro.
+
+
 3.0.8 beta - 20/12/2026
 --------------------------------------------------------------------------
 Correções
