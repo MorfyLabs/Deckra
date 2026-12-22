@@ -1,7 +1,7 @@
 {
-  "versao": "3.0.9",
+  "versao": "3.1.0",
   "url": "https://raw.githubusercontent.com/Morfy3D/Deckra/main/instalador/DECKRA-Setup.exe",
-  "sha256": "a662f3296e493968a25cb4ea2728e2f3b9da5708c73a0fcc5c5926c4e15ce8bd",
-  "tamanho": 20193213,
-  "notas": "DECKRA 3.0.9: a janela que ficava presa fora da tela (parecendo travada, sem abrir pelo ícone) agora volta sozinha."
+  "sha256": "87f87117534fc0ef2ba4586e4edd5db427a777645e66e7df275dc62a51ec6a2a",
+  "tamanho": 20193071,
+  "notas": "DECKRA 3.1.0: corrige as cores da capa no DECKRA Mobile (vermelho aparecia azul) e deixa a ligação com o celular mais estável."
 }

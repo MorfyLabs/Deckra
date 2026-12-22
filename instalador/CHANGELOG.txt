@@ -3,6 +3,13 @@ Morfy3D - https://morfy3d.com.br/deckra
 ==========================================================================
 
 
+3.1.0 beta - 21/12/2026
+--------------------------------------------------------------------------
+Correções
+- DECKRA Mobile: a capa da música chegava com vermelho e azul trocados.
+- Ligação com o celular: a procura não fecha mais sozinha, celular que some deixa de aparecer como conectado e conexões paradas expiram.
+
+
 3.0.9 beta - 21/12/2026
 --------------------------------------------------------------------------
 Correções
