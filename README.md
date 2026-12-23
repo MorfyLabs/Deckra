@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./.github/assets/deckra-overview-v1.png" alt="DECKRA — controle de áudio por aplicativo. Microfone e equalizador, Controles de reprodução, Controle pelo celular Android." width="100%">
+  <img src="./docs/assets/deckra-overview-v2.webp" alt="DECKRA para Windows e Android: volume por aplicativo, microfone e equalizador, controles de mídia e controle pelo celular na rede local." width="100%">
 </p>
 
 <h1 align="center">DECKRA</h1>
@@ -10,15 +10,18 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Windows-2.0.1-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 2.0.1">
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 e 11">
   <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
   <img src="https://img.shields.io/badge/Licença-Proprietária-7157D9?style=for-the-badge" alt="Código proprietário">
 </p>
 
 <p align="center">
-  <a href="https://morfy3d.com.br/deckra.html"><strong>Conheça o DECKRA</strong></a> ·
-  <a href="https://raw.githubusercontent.com/Morfy3D/Deckra/main/instalador/DECKRA-Setup.exe">Baixar para Windows</a> ·
-  <a href="https://raw.githubusercontent.com/Morfy3D/Deckra/main/mobile/DECKRA-Mobile.apk">Baixar para Android</a>
+  <a href="https://raw.githubusercontent.com/MorfyLabs/Deckra/main/instalador/DECKRA-Setup.exe"><img src="./docs/assets/botao-windows.svg" alt="Baixar para Windows" width="250" height="64"></a>
+  <a href="https://raw.githubusercontent.com/MorfyLabs/Deckra/main/mobile/DECKRA-Mobile.apk"><img src="./docs/assets/botao-android.svg" alt="Baixar para Android" width="250" height="64"></a>
+</p>
+
+<p align="center">
+  <a href="https://morfy3d.com.br/deckra.html"><strong>Conheça o DECKRA</strong></a>
 </p>
 
 ---
