@@ -18,10 +18,7 @@
 <p align="center">
   <a href="https://raw.githubusercontent.com/MorfyLabs/Deckra/main/instalador/DECKRA-Setup.exe"><img src="./docs/assets/botao-windows.svg" alt="Baixar para Windows" width="250" height="64"></a>
   <a href="https://raw.githubusercontent.com/MorfyLabs/Deckra/main/mobile/DECKRA-Mobile.apk"><img src="./docs/assets/botao-android.svg" alt="Baixar para Android" width="250" height="64"></a>
-</p>
-
-<p align="center">
-  <a href="https://morfy3d.com.br/deckra.html"><strong>Conheça o DECKRA</strong></a>
+  <a href="https://morfy3d.com.br/deckra.html"><img src="./docs/assets/botao-site.svg" alt="Conheça o DECKRA" width="250" height="64"></a>
 </p>
 
 ---
