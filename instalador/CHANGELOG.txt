@@ -3,6 +3,21 @@ Morfy3D - https://morfy3d.com.br/deckra
 ==========================================================================
 
 
+3.1.1 beta - 24/12/2026
+--------------------------------------------------------------------------
+Correções
+- O app não depende mais do Visual C++ instalado no computador (sem ele, não abria).
+- Fechar e abrir em seguida: não abria nada ou dizia que já estava aberto.
+- Desligar o Windows com o DECKRA aberto: ele responde na hora, tira os mudos e grava os ajustes.
+- Modo View: abrir e fechar várias vezes não acumula mais memória.
+- Arquivo de ajustes estragado (queda de luz, por exemplo): volta sozinho da cópia de segurança.
+- Janela fora da tela ou maior que o monitor volta para o lugar.
+- Widget: se fechar sozinho, o app tenta abrir de novo; o menu fecha ao clicar fora.
+Melhorias
+- Minimizado, o app não gasta processador com as barras de som.
+- Letras e títulos com caracteres especiais e capas com defeito são tratados com mais segurança.
+
+
 3.1.0 beta - 21/12/2026
 --------------------------------------------------------------------------
 Correções
